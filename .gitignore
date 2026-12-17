@@ -30,3 +30,14 @@
 *.exe
 *.out
 *.app
+
+.vs/
+Code/.vs/
+*.ipch
+out/
+build/
+Code/out/
+cmake-build-*/
+x64/
+
+ThirdParty/slang/
